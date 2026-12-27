@@ -25,5 +25,5 @@ SOFTWARE.
 The color palette comes from nightfox.nvim (https://github.com/EdenEast/nightfox.nvim),
 MIT License, Copyright (c) 2021 James Simpson
 
-The wallpapers in backgrounds/ are not
-covered by this license. They belong to their authors; see the README for sources.
+The wallpapers in backgrounds/ are edited versions of photos released under CC0 1.0
+(https://creativecommons.org/publicdomain/zero/1.0/); see the README for sources.

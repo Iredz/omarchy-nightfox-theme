@@ -16,12 +16,12 @@ This replaces any theme already installed as `nightfox`.
 
 | | | |
 |---|---|---|
-| ![Moonlit ridge](backgrounds/1-moonlit-ridge.jpg) | ![Fuji at night](backgrounds/2-fuji-night.jpg) | ![Starry pier](backgrounds/3-starry-pier.jpg) |
-| [Moonlit ridge](https://wallhaven.cc/w/o3z85l) | [Fuji at night](https://wallhaven.cc/w/1k6ljv) | [Starry pier](https://wallhaven.cc/w/4lgz32) |
-| ![Snow fox](backgrounds/4-snow-fox.jpg) | ![Moon tree](backgrounds/5-moon-tree.jpg) | ![Dusk plain](backgrounds/6-dusk-plain.jpg) |
-| [Snow fox](https://wallhaven.cc/w/n6x2pq) | [Moon tree](https://wallhaven.cc/w/p9gr2p) | [Dusk plain](https://wallhaven.cc/w/p8gp83) |
+| ![Blue mountains](backgrounds/1-blue-mountains.jpg) | ![Annapurna](backgrounds/2-annapurna.jpg) | ![Mountain lake](backgrounds/3-mountain-lake.jpg) |
+| [Blue mountains](https://commons.wikimedia.org/wiki/File:Starry_sky_over_rough_mountains_%28Unsplash%29.jpg) by Korney Violin | [Annapurna](https://commons.wikimedia.org/wiki/File:Shooting_stars_over_Annapurna_mountains_%28Unsplash%29.jpg) by Arto Marttinen | [Mountain lake](https://commons.wikimedia.org/wiki/File:Starry_sky_over_a_mountain_and_a_lake_%28Unsplash%29.jpg) by Priscilla Du Preez |
+| ![Milky Way over Big Sur](backgrounds/4-big-sur-milky-way.jpg) | ![Foggy forest](backgrounds/5-foggy-forest.jpg) | ![Aurora](backgrounds/6-aurora.jpg) |
+| [Milky Way over Big Sur](https://commons.wikimedia.org/wiki/File:Milky_Way_Big_Sur_%28Unsplash%29.jpg) by Robson Hatsukami Morgan | [Foggy forest](https://commons.wikimedia.org/wiki/File:Foggy_woodlands_%28Unsplash%29.jpg) by Roksolana Zasiadko | [Aurora](https://commons.wikimedia.org/wiki/File:PIXNIO-1094468-aurora_borealis.jpg) by Yuliya |
 
-The originals come from Wallhaven and belong to their authors. They were recolored to fit the palette.
+The original photos are CC0, from Wikimedia Commons. They were recolored and given a blue gradient to fit the palette.
 
 ## Credits
 
